@@ -103,4 +103,5 @@ Patient ID: 201
 Disease: Fever
 ```
 **Result**
+
 The Python program successfully demonstrates hierarchical inheritance by allowing the Employee and Patient classes to inherit common attributes and methods from the base class Details.
